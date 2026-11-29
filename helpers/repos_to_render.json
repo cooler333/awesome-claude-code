@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:44:04Z",
+  "generated_at": "2026-11-29T15:45:36Z",
   "generator": "helpers/render.py",
   "count": 100,
   "repos": [
@@ -37,6 +37,7 @@
     "Egonex-AI/Understand-Anything",
     "modelcontextprotocol/servers",
     "cheaper-inference/OmniRoute",
+    "Ebony-Vinyl/dsh-our-free-model",
     "rtk-ai/rtk",
     "unclecode/crawl4ai",
     "career-ops-hq/career-ops",
@@ -45,8 +46,8 @@
     "ruvnet/ruflo",
     "microsoft/ai-agents-for-beginners",
     "headroomlabs-ai/headroom",
-    "shareAI-lab/learn-claude-code",
     "rohitg00/ai-engineering-from-scratch",
+    "shareAI-lab/learn-claude-code",
     "ComposioHQ/awesome-claude-skills",
     "dair-ai/Prompt-Engineering-Guide",
     "cloudflare/security-audit-skill",
@@ -86,22 +87,21 @@
     "Niko1221/Strata",
     "anthropics/claude-plugins-official",
     "gogs/gogs",
-    "ifixai-ai/iFixAi",
     "luongnv89/claude-howto",
+    "ifixai-ai/iFixAi",
     "LibreChat-AI/LibreChat",
     "streamlit/streamlit",
     "reactive-resume/reactive-resume",
     "zhaoxuya520/reverse-skill",
+    "yetone/magpie",
     "wshobson/agents",
     "volcengine/OpenViking",
     "tinyhumansai/openhuman",
-    "yetone/magpie",
     "patchy631/ai-engineering-hub",
     "anthropics/financial-services",
     "Donchitos/Claude-Code-Game-Studios",
     "vercel-labs/skills",
     "codewhale-hq/Codewhale",
-    "Yeachan-Heo/oh-my-claudecode",
-    "drawdb-io/drawdb"
+    "Yeachan-Heo/oh-my-claudecode"
   ]
 }
