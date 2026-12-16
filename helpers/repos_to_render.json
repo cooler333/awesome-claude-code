@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:30:36Z",
+  "generated_at": "2026-12-16T17:28:03Z",
   "generator": "helpers/render.py",
   "count": 100,
   "repos": [
@@ -41,8 +41,8 @@
     "modelcontextprotocol/servers",
     "rtk-ai/rtk",
     "unclecode/crawl4ai",
-    "career-ops-hq/career-ops",
     "OpenMontageInc/OpenMontage",
+    "career-ops-hq/career-ops",
     "cloudflare/security-audit-skill",
     "mvanhorn/last30days-skill",
     "ruvnet/ruflo",
@@ -50,8 +50,8 @@
     "microsoft/ai-agents-for-beginners",
     "cathrynlavery/diagram-design",
     "headroomlabs-ai/headroom",
-    "shareAI-lab/learn-claude-code",
     "ComposioHQ/awesome-claude-skills",
+    "shareAI-lab/learn-claude-code",
     "blader/humanizer",
     "dair-ai/Prompt-Engineering-Guide",
     "colbymchenry/codegraph",
@@ -61,9 +61,9 @@
     "ai-job-search-dev/ai-job-search",
     "HKUDS/CLI-Anything",
     "hindsightai/hindsight",
+    "shanraisshan/claude-code-best-practice",
     "Nutlope/hallmark",
     "mem0ai/mem0",
-    "shanraisshan/claude-code-best-practice",
     "ayghri/i-have-adhd",
     "coreyhaines31/marketingskills",
     "upstash/context7",
@@ -78,8 +78,8 @@
     "obsidianmd/obsidian-skills",
     "ccch1mneyyy/dsh-Go",
     "bmad-code-org/BMAD-METHOD",
-    "anthropics/claude-cookbooks",
     "vercel-labs/agent-browser",
+    "anthropics/claude-cookbooks",
     "herdrdev/herdr",
     "DavidHDev/react-bits",
     "run-llama/llama_index",
@@ -97,11 +97,11 @@
     "vercel-labs/skills",
     "wshobson/agents",
     "volcengine/OpenViking",
+    "BaaRai/ARTEX",
     "Donchitos/Claude-Code-Game-Studios",
     "tinyhumansai/openhuman",
-    "BaaRai/ARTEX",
     "patchy631/ai-engineering-hub",
     "anthropics/financial-services",
-    "h4ckf0r0day/obscura"
+    "mksglu/context-mode"
   ]
 }
