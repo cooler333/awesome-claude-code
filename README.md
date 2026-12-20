@@ -113,6 +113,7 @@
 | 91 | [ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 46.5k | new | +8,431 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
 | 96 | [openhuman](https://github.com/tinyhumansai/openhuman) | ⭐ 43.2k | -2 | +102 | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS. |
 | 97 | [context-mode](https://github.com/mksglu/context-mode) | ⭐ 42.7k | new | +5,937 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| - | [ReMynd](https://remyndai.com) | - | macOS | - | Local photographic memory for your Mac and your AI agents. |
 
 ### Agent harness
 
