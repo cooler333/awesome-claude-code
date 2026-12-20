@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:37:55Z",
+  "generated_at": "2026-12-20T12:43:59Z",
   "generator": "helpers/render.py",
   "count": 100,
   "repos": [
@@ -67,12 +67,12 @@
     "ayghri/i-have-adhd",
     "emilkowalski/skills",
     "upstash/context7",
-    "Gathin23/cleanyourtv",
     "ccch1mneyyy/dsh-Go",
+    "Gathin23/cleanyourtv",
     "ChromeDevTools/chrome-devtools-mcp",
     "Imbad0202/academic-research-skills",
-    "MemPalace/mempalace",
     "K-Dense-AI/scientific-agent-skills",
+    "MemPalace/mempalace",
     "hesreallyhim/awesome-claude-code",
     "alibaba/open-code-review",
     "obsidianmd/obsidian-skills",
@@ -90,10 +90,10 @@
     "luongnv89/claude-howto",
     "gogs/gogs",
     "ifixai-ai/iFixAi",
+    "BaaRai/ARTEX",
     "streamlit/streamlit",
     "reactive-resume/reactive-resume",
     "zhaoxuya520/reverse-skill",
-    "BaaRai/ARTEX",
     "vercel-labs/skills",
     "wshobson/agents",
     "volcengine/OpenViking",
@@ -101,7 +101,7 @@
     "tinyhumansai/openhuman",
     "mksglu/context-mode",
     "patchy631/ai-engineering-hub",
-    "anthropics/financial-services",
-    "h4ckf0r0day/obscura"
+    "h4ckf0r0day/obscura",
+    "anthropics/financial-services"
   ]
 }
