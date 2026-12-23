@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:27:40Z",
+  "generated_at": "2026-12-23T14:10:47Z",
   "generator": "helpers/render.py",
   "count": 100,
   "repos": [
@@ -47,8 +47,8 @@
     "ruvnet/ruflo",
     "microsoft/ai-agents-for-beginners",
     "rohitg00/ai-engineering-from-scratch",
-    "cathrynlavery/diagram-design",
     "blader/humanizer",
+    "cathrynlavery/diagram-design",
     "headroomlabs-ai/headroom",
     "ComposioHQ/awesome-claude-skills",
     "shareAI-lab/learn-claude-code",
@@ -63,10 +63,9 @@
     "shanraisshan/claude-code-best-practice",
     "Nutlope/hallmark",
     "mem0ai/mem0",
-    "ccch1mneyyy/dsh-Go",
     "coreyhaines31/marketingskills",
-    "ayghri/i-have-adhd",
     "emilkowalski/skills",
+    "ayghri/i-have-adhd",
     "upstash/context7",
     "Gathin23/cleanyourtv",
     "ChromeDevTools/chrome-devtools-mcp",
@@ -85,8 +84,8 @@
     "run-llama/llama_index",
     "yetone/magpie",
     "anthropics/claude-plugins-official",
-    "DeusData/codebase-memory-mcp",
     "BaaRai/ARTEX",
+    "DeusData/codebase-memory-mcp",
     "LibreChat-AI/LibreChat",
     "luongnv89/claude-howto",
     "gogs/gogs",
@@ -95,13 +94,14 @@
     "reactive-resume/reactive-resume",
     "zhaoxuya520/reverse-skill",
     "vercel-labs/skills",
-    "wshobson/agents",
     "Donchitos/Claude-Code-Game-Studios",
-    "volcengine/OpenViking",
     "mksglu/context-mode",
+    "wshobson/agents",
+    "volcengine/OpenViking",
     "tinyhumansai/openhuman",
+    "HKUDS/Vibe-Trading",
     "h4ckf0r0day/obscura",
     "patchy631/ai-engineering-hub",
-    "HKUDS/Vibe-Trading"
+    "anthropics/financial-services"
   ]
 }
