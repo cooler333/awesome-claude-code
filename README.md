@@ -1,6 +1,6 @@
 # Awesome Claude Code & Agent Tools
 
-> **Updated 2026-12-31 14:47 UTC**
+> **Updated 2027-01-01 15:13 UTC**
 
 ## Contents
 
@@ -22,46 +22,46 @@
 
 | # | Name | Stars | +Stars | Growth |
 |:---|:---|:---|:---|:---|
-| 9 | [orca](https://github.com/stablyai/orca) | ⭐ 227.8k | +17,819 | +8.5% |
-| 42 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 87.0k | +12,387 | +16.6% |
-| 73 | [ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 60.6k | +9,266 | +18.0% |
-| 29 | [t3code](https://github.com/pingdotgg/t3code) | ⭐ 119.1k | +8,658 | +7.8% |
-| 1 | [rea](https://github.com/morluto/rea) | ⭐ 518.0k | +8,473 | +1.7% |
+| 9 | [orca](https://github.com/stablyai/orca) | ⭐ 229.4k | +16,567 | +7.8% |
+| 42 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 88.4k | +11,608 | +15.1% |
+| 71 | [ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 61.5k | +9,378 | +18.0% |
+| 1 | [rea](https://github.com/morluto/rea) | ⭐ 519.0k | +8,554 | +1.7% |
+| 29 | [t3code](https://github.com/pingdotgg/t3code) | ⭐ 120.1k | +8,362 | +7.5% |
 
 ## Top 30
 
 | # | Name | Stars | Pos | +Stars | Category | Description |
 |:---|:---|:---|:---|:---|:---|:---|
-| 1 | [rea](https://github.com/morluto/rea) | ⭐ 518.0k | — | +8,473 | MCP server / tooling | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
-| 2 | [openclaw](https://github.com/openclaw/openclaw) | ⭐ 397.2k | — | +474 | Other | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
-| 3 | [skills (mattpocock)](https://github.com/mattpocock/skills) | ⭐ 363.2k | — | +6,544 | Claude Code skills | Skills for Real Engineers. Straight from my .agents directory. |
-| 4 | [superpowers](https://github.com/obra/superpowers) | ⭐ 346.5k | — | +3,311 | Claude Code skills | An agentic skills framework & software development methodology that works. |
-| 5 | [ECC](https://github.com/affaan-m/ECC) | ⭐ 332.5k | — | +4,826 | MCP server / tooling | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
-| 6 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 303.3k | — | +3,570 | Agent harness | DeepSeek Harness: Everything is a Plugin. |
-| 7 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 278.5k | — | +2,618 | Agent harness | The agent that grows with you |
-| 8 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ⭐ 244.3k | — | +1,291 | Claude Code skills | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. |
-| 9 | [orca](https://github.com/stablyai/orca) | ⭐ 227.8k | +2 | +17,819 | Coding agent CLI | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| 10 | [ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 223.1k | -1 | +3,910 | Prompts & system prompts | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| 11 | [skills (anthropics)](https://github.com/anthropics/skills) | ⭐ 214.0k | -1 | +2,373 | Official Anthropic | Public repository for Agent Skills |
-| 12 | [agency-agents](https://github.com/msitarzewski/agency-agents) | ⭐ 179.3k | — | +1,497 | Agent harness | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. |
-| 13 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ⭐ 177.2k | — | +7,831 | Claude Code skills | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| 14 | [graphify](https://github.com/Graphify-Labs/graphify) | ⭐ 167.4k | — | +2,863 | MCP server / tooling | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. |
-| 15 | [cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165.5k | — | +1,758 | MCP server / tooling | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io |
-| 16 | [claude-code](https://github.com/anthropics/claude-code) | ⭐ 161.1k | — | +787 | Official Anthropic | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
-| 17 | [spec-kit](https://github.com/github/spec-kit) | ⭐ 157.7k | — | +974 | Spec-driven dev | 💫 Toolkit to help you get started with SDD or any other process! |
-| 18 | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 149.8k | +1 | +4,202 | Coding agent CLI | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
-| 19 | [gstack](https://github.com/garrytan/gstack) | ⭐ 146.7k | -1 | +1,039 | Claude Code skills | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. |
-| 20 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | ⭐ 135.8k | — | +2,642 | Claude Code skills | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
-| 21 | [impeccable](https://github.com/pbakaus/impeccable) | ⭐ 134.5k | — | +4,067 | Claude Code skills | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
-| 22 | [caveman](https://github.com/JuliusBrussee/caveman) | ⭐ 129.7k | — | +1,153 | Prompts & system prompts | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. |
-| 23 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | ⭐ 128.1k | — | +838 | Agent harness | TradingAgents: Towards Agentic Finance Research |
-| 24 | [agent-skills](https://github.com/addyosmani/agent-skills) | ⭐ 127.7k | — | +1,093 | Claude Code skills | Production-grade engineering skills for AI coding agents. |
-| 25 | [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | ⭐ 126.3k | — | +406 | Learning & guides | 21 Lessons, Get Started Building with Generative AI |
-| 26 | [paperclip](https://github.com/paperclipai/paperclip) | ⭐ 125.9k | +1 | +1,776 | Claude Code skills | The open-source app everyone uses to manage agents at work |
-| 27 | [claude-mem](https://github.com/thedotmack/claude-mem) | ⭐ 124.8k | +1 | +737 | Claude Code skills | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More |
-| 28 | [browser-use](https://github.com/browser-use/browser-use) | ⭐ 124.8k | -2 | +495 | MCP server / tooling | Stealth browser infrastructure for AI agents. |
-| 29 | [t3code](https://github.com/pingdotgg/t3code) | ⭐ 119.1k | +2 | +8,658 | Agent harness | The best way to control Claude Code, Codex and more from any computer or phone |
-| 30 | [archify](https://github.com/tt-a1i/archify) | ⭐ 116.2k | -1 | +2,348 | Claude Code skills | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| 1 | [rea](https://github.com/morluto/rea) | ⭐ 519.0k | — | +8,554 | MCP server / tooling | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
+| 2 | [openclaw](https://github.com/openclaw/openclaw) | ⭐ 397.2k | — | +458 | Other | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 |
+| 3 | [skills (mattpocock)](https://github.com/mattpocock/skills) | ⭐ 364.3k | — | +6,971 | Claude Code skills | Skills for Real Engineers. Straight from my .agents directory. |
+| 4 | [superpowers](https://github.com/obra/superpowers) | ⭐ 346.8k | — | +3,257 | Claude Code skills | An agentic skills framework & software development methodology that works. |
+| 5 | [ECC](https://github.com/affaan-m/ECC) | ⭐ 333.0k | — | +4,426 | MCP server / tooling | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
+| 6 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 303.6k | — | +3,445 | Agent harness | DeepSeek Harness: Everything is a Plugin. |
+| 7 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 278.7k | — | +2,566 | Agent harness | The agent that grows with you |
+| 8 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | ⭐ 244.4k | — | +1,298 | Claude Code skills | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. |
+| 9 | [orca](https://github.com/stablyai/orca) | ⭐ 229.4k | +1 | +16,567 | Coding agent CLI | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| 10 | [ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ 223.6k | -1 | +4,017 | Prompts & system prompts | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| 11 | [skills (anthropics)](https://github.com/anthropics/skills) | ⭐ 214.2k | — | +2,050 | Official Anthropic | Public repository for Agent Skills |
+| 12 | [agency-agents](https://github.com/msitarzewski/agency-agents) | ⭐ 179.4k | — | +1,428 | Agent harness | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. |
+| 13 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ⭐ 177.7k | — | +6,539 | Claude Code skills | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| 14 | [graphify](https://github.com/Graphify-Labs/graphify) | ⭐ 167.9k | — | +3,022 | MCP server / tooling | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. |
+| 15 | [cc-switch](https://github.com/farion1231/cc-switch) | ⭐ 165.7k | — | +1,642 | MCP server / tooling | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io |
+| 16 | [claude-code](https://github.com/anthropics/claude-code) | ⭐ 161.2k | — | +769 | Official Anthropic | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. |
+| 17 | [spec-kit](https://github.com/github/spec-kit) | ⭐ 157.9k | — | +968 | Spec-driven dev | 💫 Toolkit to help you get started with SDD or any other process! |
+| 18 | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ 150.2k | — | +4,032 | Coding agent CLI | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
+| 19 | [gstack](https://github.com/garrytan/gstack) | ⭐ 146.8k | — | +1,011 | Claude Code skills | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. |
+| 20 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | ⭐ 136.2k | — | +2,699 | Claude Code skills | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
+| 21 | [impeccable](https://github.com/pbakaus/impeccable) | ⭐ 135.0k | — | +4,145 | Claude Code skills | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| 22 | [caveman](https://github.com/JuliusBrussee/caveman) | ⭐ 129.8k | — | +1,137 | Prompts & system prompts | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. |
+| 23 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | ⭐ 128.2k | — | +843 | Agent harness | TradingAgents: Towards Agentic Finance Research |
+| 24 | [agent-skills](https://github.com/addyosmani/agent-skills) | ⭐ 127.8k | — | +1,088 | Claude Code skills | Production-grade engineering skills for AI coding agents. |
+| 25 | [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | ⭐ 126.4k | — | +384 | Learning & guides | 21 Lessons, Get Started Building with Generative AI |
+| 26 | [paperclip](https://github.com/paperclipai/paperclip) | ⭐ 126.1k | +1 | +1,811 | Claude Code skills | The open-source app everyone uses to manage agents at work |
+| 27 | [claude-mem](https://github.com/thedotmack/claude-mem) | ⭐ 124.8k | +1 | +749 | Claude Code skills | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More |
+| 28 | [browser-use](https://github.com/browser-use/browser-use) | ⭐ 124.8k | -2 | +488 | MCP server / tooling | Stealth browser infrastructure for AI agents. |
+| 29 | [t3code](https://github.com/pingdotgg/t3code) | ⭐ 120.1k | +2 | +8,362 | Agent harness | The best way to control Claude Code, Codex and more from any computer or phone |
+| 30 | [archify](https://github.com/tt-a1i/archify) | ⭐ 116.6k | -1 | +2,567 | Claude Code skills | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
 
 ## By category
 
@@ -69,121 +69,121 @@
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 77 | [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | ⭐ 57.1k | — | +355 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
-| 83 | [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ⭐ 51.0k | +1 | +483 | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
+| 78 | [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | ⭐ 57.1k | -1 | +311 | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
+| 83 | [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ⭐ 51.1k | +1 | +471 | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
 
 ### Claude Code skills
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 31 | [open-design](https://github.com/nexu-io/open-design) | ⭐ 114.2k | -1 | +845 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. |
-| 33 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | ⭐ 98.5k | +1 | +991 | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. |
-| 39 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | ⭐ 91.5k | +1 | +1,505 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
-| 45 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | ⭐ 85.0k | +2 | +1,076 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
-| 53 | [Mole](https://github.com/tw93/Mole) | ⭐ 79.6k | — | +581 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. |
-| 60 | [hallmark](https://github.com/Nutlope/hallmark) | ⭐ 74.0k | +1 | +1,476 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| 62 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | ⭐ 70.3k | +1 | +2,072 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
-| 63 | [skills (emilkowalski)](https://github.com/emilkowalski/skills) | ⭐ 69.6k | +1 | +1,743 | Skills for Designers and Engineers. |
-| 64 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | ⭐ 68.3k | +1 | +661 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
-| 69 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ⭐ 62.3k | +1 | +664 | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude… |
-| 74 | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | ⭐ 60.3k | — | +534 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
-| 93 | [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | ⭐ 47.1k | -1 | +317 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 +… |
-| 94 | [skills (vercel-labs)](https://github.com/vercel-labs/skills) | ⭐ 45.9k | -1 | +996 | The open agent skills tool - npx skills |
-| 96 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | ⭐ 45.3k | -2 | +1,005 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy. |
-| 99 | [agents](https://github.com/wshobson/agents) | ⭐ 44.3k | -3 | +220 | Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
+| 31 | [open-design](https://github.com/nexu-io/open-design) | ⭐ 114.3k | -1 | +807 | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. |
+| 34 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | ⭐ 98.6k | — | +1,005 | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. |
+| 39 | [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | ⭐ 91.6k | +1 | +1,422 | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| 45 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | ⭐ 85.1k | +2 | +1,067 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
+| 53 | [Mole](https://github.com/tw93/Mole) | ⭐ 79.6k | — | +557 | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps. |
+| 60 | [hallmark](https://github.com/Nutlope/hallmark) | ⭐ 74.1k | +1 | +1,455 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| 62 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | ⭐ 70.5k | +1 | +2,101 | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
+| 63 | [skills (emilkowalski)](https://github.com/emilkowalski/skills) | ⭐ 69.9k | +1 | +1,773 | Skills for Designers and Engineers. |
+| 64 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | ⭐ 68.4k | +1 | +646 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
+| 69 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ⭐ 62.4k | +1 | +646 | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude… |
+| 74 | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | ⭐ 60.4k | — | +515 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
+| 92 | [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | ⭐ 47.1k | — | +301 | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 +… |
+| 94 | [skills (vercel-labs)](https://github.com/vercel-labs/skills) | ⭐ 46.0k | -1 | +1,005 | The open agent skills tool - npx skills |
+| 96 | [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | ⭐ 45.4k | -1 | +1,002 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy. |
+| 99 | [agents](https://github.com/wshobson/agents) | ⭐ 44.3k | -3 | +224 | Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals. |
 
 ### MCP server / tooling
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 32 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ⭐ 99.8k | +1 | +240 | A collection of MCP servers. |
-| 34 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ⭐ 98.3k | +1 | +2,248 | ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. |
-| 35 | [servers](https://github.com/modelcontextprotocol/servers) | ⭐ 93.3k | +1 | +193 | Model Context Protocol Reference Servers |
-| 40 | [crawl4ai](https://github.com/unclecode/crawl4ai) | ⭐ 89.6k | +1 | +258 | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it. |
-| 44 | [ruflo](https://github.com/ruvnet/ruflo) | ⭐ 85.8k | -1 | +708 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many… |
-| 49 | [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ⭐ 82.6k | — | +397 | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows |
-| 66 | [context7](https://github.com/upstash/context7) | ⭐ 67.2k | — | +301 | Context7 Platform -- Up-to-date docs for AI agents |
-| 67 | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ⭐ 65.1k | +1 | +559 | Chrome DevTools for coding agents |
-| 71 | [mempalace](https://github.com/MemPalace/mempalace) | ⭐ 61.2k | — | +87 | The best-benchmarked open-source AI memory system. And it's free. |
-| 73 | [ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 60.6k | +10 | +9,266 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
-| 79 | [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | ⭐ 56.1k | +1 | +1,272 | 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| 84 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | ⭐ 50.5k | +1 | +175 | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. |
-| 85 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | ⭐ 48.8k | +1 | +238 | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image… |
-| 92 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | ⭐ 47.1k | -1 | +220 | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
-| 95 | [context-mode](https://github.com/mksglu/context-mode) | ⭐ 45.4k | — | +1,159 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
-| 100 | [openhuman](https://github.com/tinyhumansai/openhuman) | ⭐ 43.4k | -1 | +90 | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS. |
+| 32 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ⭐ 99.8k | +1 | +229 | A collection of MCP servers. |
+| 33 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ⭐ 98.7k | +2 | +2,354 | ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. |
+| 35 | [servers](https://github.com/modelcontextprotocol/servers) | ⭐ 93.4k | +1 | +183 | Model Context Protocol Reference Servers |
+| 40 | [crawl4ai](https://github.com/unclecode/crawl4ai) | ⭐ 89.7k | +1 | +272 | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it. |
+| 44 | [ruflo](https://github.com/ruvnet/ruflo) | ⭐ 85.9k | -1 | +722 | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many… |
+| 49 | [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ⭐ 82.6k | — | +390 | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows |
+| 66 | [context7](https://github.com/upstash/context7) | ⭐ 67.2k | — | +291 | Context7 Platform -- Up-to-date docs for AI agents |
+| 67 | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ⭐ 65.1k | +1 | +407 | Chrome DevTools for coding agents |
+| 71 | [ARTEX](https://github.com/BaaRai/ARTEX) | ⭐ 61.5k | +12 | +9,378 | Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. |
+| 72 | [mempalace](https://github.com/MemPalace/mempalace) | ⭐ 61.2k | -1 | +99 | The best-benchmarked open-source AI memory system. And it's free. |
+| 80 | [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | ⭐ 56.2k | — | +1,211 | 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| 84 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | ⭐ 50.5k | +1 | +163 | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. |
+| 85 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | ⭐ 48.8k | +1 | +221 | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image… |
+| 93 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | ⭐ 47.1k | -2 | +149 | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
+| 95 | [context-mode](https://github.com/mksglu/context-mode) | ⭐ 45.5k | -1 | +1,096 | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| 100 | [sculta](https://github.com/wrong-nebula/sculta) | ⭐ 43.5k | new | +5,447 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
 
 ### Agent harness
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 36 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | ⭐ 92.2k | +2 | +1,403 | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. |
-| 38 | [career-ops](https://github.com/career-ops-hq/career-ops) | ⭐ 91.9k | +1 | +1,494 | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You… |
-| 41 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 89.1k | +1 | +1,850 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
-| 42 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 87.0k | +18 | +12,387 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 48 | [headroom](https://github.com/headroomlabs-ai/headroom) | ⭐ 82.8k | — | +312 | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. |
-| 55 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ⭐ 77.5k | — | +464 | The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. |
-| 58 | [OpenBB](https://github.com/openbq-org/OpenBB) | ⭐ 77.3k | -2 | +359 | Open Data Platform for analysts, quants and AI agents. |
-| 68 | [open-code-review](https://github.com/alibaba/open-code-review) | ⭐ 62.4k | +4 | +1,764 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
-| 78 | [herdr](https://github.com/herdrdev/herdr) | ⭐ 57.0k | — | +710 | the runtime your coding agents live on |
-| 80 | [react-bits](https://github.com/DavidHDev/react-bits) | ⭐ 55.8k | -1 | +781 | The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. |
-| 82 | [llama_index](https://github.com/run-llama/llama_index) | ⭐ 53.4k | -1 | +49 | LlamaIndex is the document processing platform for AI |
-| 87 | [freefall](https://github.com/walidboulanouar/freefall) | ⭐ 48.1k | new | +5,752 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |
-| 88 | [gogs](https://github.com/gogs/gogs) | ⭐ 48.1k | — | +35 | The painless way to host your own Git service |
-| 90 | [obscura](https://github.com/h4ckf0r0day/obscura) | ⭐ 47.2k | +10 | +4,031 | The headless browser for AI agents and web scraping |
+| 36 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | ⭐ 92.4k | +2 | +1,439 | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. |
+| 37 | [career-ops](https://github.com/career-ops-hq/career-ops) | ⭐ 92.2k | +2 | +1,589 | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You… |
+| 41 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 89.3k | +1 | +1,774 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| 42 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 88.4k | +15 | +11,608 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 48 | [headroom](https://github.com/headroomlabs-ai/headroom) | ⭐ 82.9k | — | +316 | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. |
+| 56 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ⭐ 77.6k | -1 | +475 | The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. |
+| 58 | [OpenBB](https://github.com/openbq-org/OpenBB) | ⭐ 77.3k | -2 | +372 | Open Data Platform for analysts, quants and AI agents. |
+| 68 | [open-code-review](https://github.com/alibaba/open-code-review) | ⭐ 62.5k | +4 | +1,348 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
+| 77 | [herdr](https://github.com/herdrdev/herdr) | ⭐ 57.1k | +1 | +656 | the runtime your coding agents live on |
+| 79 | [react-bits](https://github.com/DavidHDev/react-bits) | ⭐ 56.3k | — | +1,246 | The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. |
+| 82 | [llama_index](https://github.com/run-llama/llama_index) | ⭐ 53.4k | -1 | +47 | LlamaIndex is the document processing platform for AI |
+| 86 | [freefall](https://github.com/walidboulanouar/freefall) | ⭐ 48.6k | +14 | +5,261 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |
+| 88 | [gogs](https://github.com/gogs/gogs) | ⭐ 48.1k | — | +37 | The painless way to host your own Git service |
+| 89 | [obscura](https://github.com/h4ckf0r0day/obscura) | ⭐ 47.5k | +9 | +3,564 | The headless browser for AI agents and web scraping |
 | 91 | [streamlit](https://github.com/streamlit/streamlit) | ⭐ 47.1k | -1 | +163 | Streamlit — The agent-native framework for data apps and dashboards. |
-| 97 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | ⭐ 45.1k | +1 | +1,751 | "Vibe-Trading: Your Personal Trading Agent" |
+| 97 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | ⭐ 45.1k | +2 | +1,459 | "Vibe-Trading: Your Personal Trading Agent" |
 
 ### Coding agent CLI
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 37 | [rtk](https://github.com/rtk-ai/rtk) | ⭐ 92.0k | — | +942 | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies |
-| 51 | [codegraph](https://github.com/colbymchenry/codegraph) | ⭐ 81.6k | — | +530 | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local |
-| 59 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | ⭐ 76.6k | -1 | +853 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| 72 | [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | ⭐ 61.2k | +1 | +491 | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents,… |
-| 76 | [agent-browser](https://github.com/vercel-labs/agent-browser) | ⭐ 57.1k | — | +371 | Browser automation CLI for AI agents |
-| 81 | [magpie](https://github.com/yetone/magpie) | ⭐ 54.0k | +1 | +2,080 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. |
-| 89 | [iFixAi](https://github.com/ifixai-ai/iFixAi) | ⭐ 47.3k | — | -60 | Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds. |
+| 38 | [rtk](https://github.com/rtk-ai/rtk) | ⭐ 92.1k | -1 | +937 | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies |
+| 51 | [codegraph](https://github.com/colbymchenry/codegraph) | ⭐ 81.6k | — | +463 | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local |
+| 59 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | ⭐ 76.6k | — | +806 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
+| 73 | [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | ⭐ 61.2k | — | +484 | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents,… |
+| 76 | [agent-browser](https://github.com/vercel-labs/agent-browser) | ⭐ 57.2k | — | +375 | Browser automation CLI for AI agents |
+| 81 | [magpie](https://github.com/yetone/magpie) | ⭐ 54.2k | +1 | +1,983 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. |
+| 90 | [iFixAi](https://github.com/ifixai-ai/iFixAi) | ⭐ 47.3k | -1 | -45 | Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds. |
 
 ### Memory / context
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 56 | [hindsight](https://github.com/hindsightai/hindsight) | ⭐ 77.4k | +1 | +1,176 | Hindsight: Agent Memory That Learns |
-| 61 | [mem0](https://github.com/mem0ai/mem0) | ⭐ 71.2k | +1 | +294 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. |
-| 98 | [OpenViking](https://github.com/volcengine/OpenViking) | ⭐ 44.3k | -1 | +280 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
+| 54 | [hindsight](https://github.com/hindsightai/hindsight) | ⭐ 78.8k | +4 | +2,441 | Hindsight: Agent Memory That Learns |
+| 61 | [mem0](https://github.com/mem0ai/mem0) | ⭐ 71.3k | +1 | +290 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. |
+| 98 | [OpenViking](https://github.com/volcengine/OpenViking) | ⭐ 44.4k | -1 | +267 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
 
 ### Prompts & system prompts
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 43 | [humanizer](https://github.com/blader/humanizer) | ⭐ 86.2k | +1 | +2,144 | Agent skill that removes signs of AI-generated writing from text |
-| 70 | [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ⭐ 62.3k | -1 | +583 | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
+| 43 | [humanizer](https://github.com/blader/humanizer) | ⭐ 86.5k | +1 | +2,107 | Agent skill that removes signs of AI-generated writing from text |
+| 70 | [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ⭐ 62.3k | -1 | +554 | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
 
 ### Spec-driven dev
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 54 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | ⭐ 78.1k | — | +392 | Spec-driven development (SDD) for AI coding assistants. |
-| 75 | [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | ⭐ 57.6k | — | +288 | Breakthrough Method for Agile Ai Driven Development |
+| 55 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | ⭐ 78.2k | -1 | +340 | Spec-driven development (SDD) for AI coding assistants. |
+| 75 | [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | ⭐ 57.6k | — | +238 | Breakthrough Method for Agile Ai Driven Development |
 
 ### Learning & guides
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 46 | [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | ⭐ 84.8k | -1 | +722 | Learn AI Engineering! Learn it. Build it. Ship it for others. |
-| 47 | [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | ⭐ 84.5k | -1 | +513 | 18 Lessons to Get Started Building AI Agents |
-| 50 | [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 82.2k | — | +228 | Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1 |
-| 52 | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ⭐ 81.1k | — | +124 | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. |
-| 57 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ 77.3k | +2 | +1,728 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 86 | [claude-howto](https://github.com/luongnv89/claude-howto) | ⭐ 48.2k | +1 | +92 | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value. |
+| 46 | [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | ⭐ 84.8k | -1 | +703 | Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 47 | [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | ⭐ 84.6k | -1 | +532 | 18 Lessons to Get Started Building AI Agents |
+| 50 | [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 82.2k | — | +204 | Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1 |
+| 52 | [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | ⭐ 81.1k | — | +114 | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. |
+| 57 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ 77.5k | +3 | +1,667 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 87 | [claude-howto](https://github.com/luongnv89/claude-howto) | ⭐ 48.2k | — | +74 | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value. |
 
 ### Other
 
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
-| 65 | [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | ⭐ 67.9k | +2 | +1,470 | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
+| 65 | [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | ⭐ 68.1k | +2 | +1,482 | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
 
 ---
 
