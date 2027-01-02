@@ -97,6 +97,7 @@
 | # | Name | Stars | Pos | +Stars | Description |
 |:---|:---|:---|:---|:---|:---|
 | 32 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | ⭐ 99.8k | +1 | +231 | A collection of MCP servers. |
+| [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) | MIT local-first MCP persona server sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and private notes across Claude Code, Cursor, VS Code, and Codex. | | | | |
 | 33 | [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ⭐ 99.1k | +2 | +2,482 | ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. |
 | 35 | [servers](https://github.com/modelcontextprotocol/servers) | ⭐ 93.4k | +1 | +193 | Model Context Protocol Reference Servers |
 | 40 | [crawl4ai](https://github.com/unclecode/crawl4ai) | ⭐ 89.7k | +1 | +263 | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it. |
